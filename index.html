@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siber İstasyonu | White Web</title>
+  <style>
+    :root {
+      --bg-color: #0d0d0d;
+      --primary: #00ffcc;
+      --secondary: #1a1a1a;
+      --accent: #ff0066;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--primary);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--secondary);
+      border-bottom: 2px solid var(--accent);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    nav {
+      background: #111;
+      padding: 10px;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 5px 15px;
+    }
+
+    nav ul li a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      color: var(--accent);
+    }
+
+    ul {
+      text-align: left;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    button {
+      background: var(--primary);
+      color: var(--bg-color);
+      border: none;
+      padding: 12px 25px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--secondary);
+      border-top: 2px solid var(--accent);
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+      }
+      nav ul li {
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 Siber İstasyonu 🚀</h1>
+    <p>White Web: Etik, ahlak ve bilimin ışığıyla karanlığa meydan okuyan istasyon!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Ana Sayfa</a></li>
+      <li><a href="#">Manifesto</a></li>
+      <li><a href="#">Bilim ve Sanat</a></li>
+      <li><a href="#">Topluluk</a></li>
+      <li><a href="#">Hakkımızda</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Hoşgeldin!</h2>
+      <p>Siber İstasyonu, White Web’in kalbi. Burada etik siber güvenlik, anonimlik ve tüm bilim dalları üzerine ilmi içerikler bulacaksın. 
+      Amacımız: karanlık web’e karşı bilginin ışığıyla 100000 basmak.</p>
+      <button onclick="mesaj()">White Web'e Katıl</button>
+    </section>
+
+    <section>
+      <h2>White Web Manifestosu</h2>
+      <p>
+        - Karanlığa karşı ışık: Bilgi, etik ve ahlakla durmak.<br>
+        - Profesyonellik: Açık kaynak, şeffaflık ve modern teknoloji.<br>
+        - İlim: Her bilim ve sanat dalında bilgi paylaşımı.<br>
+        - Topluluk: Müslüman yapımı ama bütün etik hacker’ların ve araştırmacıların buluşma noktası.
+      </p>
+    </section>
+
+    <section>
+      <h2>Bilim ve Sanat Alanları</h2>
+      <ul>
+        <li>⚖️ Hukuk ve Adalet</li>
+        <li>➗ Matematik</li>
+        <li>🌌 Fizik ve Astrofizik</li>
+        <li>🔬 Kimya ve Nanoteknoloji</li>
+        <li>☢️ Nükleer Fizik ve Enerji</li>
+        <li>🧬 Biyokimya ve Sağlık</li>
+        <li>🤖 Mühendislik ve Fen Bilimleri</li>
+        <li>🌍 Sosyal Bilimler ve İktisat</li>
+        <li>💼 İşletme ve Yönetim</li>
+        <li>🎨 Sanat ve Tasarım</li>
+        <li>📖 Dil ve Edebiyat</li>
+        <li>🕌 İslam ve Etik</li>
+        <li>🧠 Felsefe ve Mantık</li>
+        <li>🌱 Çevre ve Ekoloji</li>
+        <li>🚀 Uzay Bilimleri</li>
+        <li>💻 Bilgisayar Bilimleri ve Yapay Zekâ</li>
+        <li>🎶 Müzik ve Sahne Sanatları</li>
+        <li>🏛️ Tarih ve Arkeoloji</li>
+        <li>🗣️ İletişim ve Medya</li>
+        <li>⚙️ Teknoloji ve İnovasyon</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Topluluk</h2>
+      <p>Siber İstasyonu, etik hacker’ların, bilim insanlarının ve meraklıların buluşma noktasıdır. 
+      Müslüman yapımıdır ama bütün dünyadaki etik hacker’lar için açıktır.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Siber İstasyonu | White Web: Her ışığa açık, her ilme açık</p>
+  </footer>
+
+  <script>
+    function mesaj() {
+      alert("White Web'e katıldın! 🚀");
+    }
+  </script>
+</body>
+</html>
